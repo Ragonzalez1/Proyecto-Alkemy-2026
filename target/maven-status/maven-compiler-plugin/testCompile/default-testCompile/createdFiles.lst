@@ -1,0 +1,13 @@
+com\telecom\Reportes.class
+com\telecom\tests\CompraPomTest.class
+com\telecom\pages\BasePage.class
+com\telecom\RecuperatorioTest.class
+com\telecom\pages\ProductPage.class
+com\telecom\pages\CheckoutPage.class
+com\telecom\pages\CartPage.class
+com\telecom\Utils.class
+com\telecom\SegundoDriverTest.class
+com\telecom\runners\CucumberTestRunner.class
+com\telecom\steps\EcommerceSteps.class
+com\telecom\PrimerDriverTest.class
+com\telecom\pages\LoginPage.class

@@ -23,8 +23,13 @@ public class LoginPage extends BasePage {
     }
 
     public void login(String usuario, String password) {
+        // Limpiamos cualquier texto previo o autocompletado antes de escribir
+        campoUsuario.clear();
         campoUsuario.sendKeys(usuario);
+
+        campoPassword.clear();
         campoPassword.sendKeys(password);
+
         botonLogin.click();
     }
 

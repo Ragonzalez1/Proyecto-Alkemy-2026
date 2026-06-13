@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.telecom.tests.CompraPomTest
--------------------------------------------------------------------------------
-Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 28.68 s -- in com.telecom.tests.CompraPomTest
